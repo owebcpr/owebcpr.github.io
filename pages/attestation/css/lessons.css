@@ -1,0 +1,345 @@
+﻿/* =========================================================
+   МЕТОДИЧНІ РОЗРОБКИ
+   ========================================================= */
+
+.lessons {
+    background: #f7f9fb;
+    color: #19394d;
+}
+
+/* =========================================================
+   ТИТУЛЬНИЙ БЛОК
+   ========================================================= */
+
+.lessons-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 75px 0 80px;
+    background: linear-gradient(135deg, #e8f2f9 0%, #f3f7fb 100%);
+}
+
+.lessons-hero::after {
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    right: 7%;
+    top: -150px;
+    border: 45px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.lessons-hero__label {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #e28a36;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.lessons-hero h1 {
+    max-width: 750px;
+    margin: 0 0 20px;
+    color: #19394d;
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.2;
+}
+
+.lessons-hero p {
+    max-width: 650px;
+    margin: 0;
+    color: #587184;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   СПИСОК ЗАНЯТЬ
+   ========================================================= */
+
+.lessons-list {
+    padding: 75px 0 90px;
+}
+
+.lessons-list .home-section-heading {
+    margin-bottom: 40px;
+}
+
+/* =========================================================
+   КАРТКА ЗАНЯТТЯ
+   ========================================================= */
+
+.lesson-item {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr) 180px;
+    align-items: center;
+    gap: 30px;
+    padding: 38px;
+    background: #ffffff;
+    border: 1px solid #e3ebf1;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(31, 66, 88, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lesson-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(31, 66, 88, 0.1);
+}
+
+.lesson-item__number {
+    align-self: start;
+    color: #e9a15e;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.lesson-item__content {
+    min-width: 0;
+}
+
+.lesson-item__category {
+    display: inline-block;
+    margin-bottom: 13px;
+    color: #5285a5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.lesson-item__content h3 {
+    margin: 0 0 15px;
+    color: #19394d;
+    font-size: 25px;
+    line-height: 1.35;
+}
+
+.lesson-item__description {
+    margin: 0 0 20px;
+    color: #63798a;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   ІНФОРМАЦІЯ ПРО ЗАНЯТТЯ
+   ========================================================= */
+
+.lesson-item__details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin-bottom: 22px;
+}
+
+.lesson-item__details span {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #607789;
+    font-size: 14px;
+}
+
+.lesson-item__details i {
+    color: #e28a36;
+}
+
+/* =========================================================
+   ОСОБЛИВОСТІ ЗАНЯТТЯ
+   ========================================================= */
+
+.lesson-item__features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 25px;
+}
+
+.lesson-item__features span {
+    padding: 8px 13px;
+    color: #47718c;
+    background: #edf4f9;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* =========================================================
+   ПОСИЛАННЯ НА ІНТЕРАКТИВНЕ ЗАНЯТТЯ
+   ========================================================= */
+
+.lesson-item__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    padding: 13px 20px;
+    color: #ffffff;
+    background: #e28a36;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.lesson-item__link:hover {
+    background: #cf7524;
+    transform: translateY(-2px);
+}
+
+.lesson-item__link i {
+    font-size: 12px;
+}
+
+/* =========================================================
+   ВІЗУАЛЬНИЙ ЕЛЕМЕНТ
+   ========================================================= */
+
+.lesson-item__visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    min-height: 180px;
+    color: #5485a3;
+    background: linear-gradient(145deg, #edf5fa, #e3eef6);
+    border-radius: 16px;
+}
+
+.lesson-item__visual i {
+    font-size: 55px;
+}
+
+.lesson-item__visual span {
+    color: #315d79;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Логотип-ссылка в шапке */
+.home-logo,
+.home-logo:visited,
+.home-logo:hover,
+.home-logo:active {
+    color: #19394d;
+    text-decoration: none;
+}
+
+.home-logo__text strong,
+.home-logo__text small {
+    color: inherit;
+    text-decoration: none;
+}
+
+.home-logo:hover .home-logo__text strong {
+    color: #e28a36;
+}
+
+.lesson-item__visual span {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* =========================================================
+   КНОПКИ МЕТОДИЧНОЇ РОЗРОБКИ
+   ========================================================= */
+
+.lesson-item__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.lesson-item__link--outline {
+    color: #47718c;
+    background: #ffffff;
+    border: 1px solid #b9cfde;
+}
+
+.lesson-item__link--outline:hover {
+    color: #ffffff;
+    background: #5285a5;
+    border-color: #5285a5;
+}
+
+@media (max-width: 600px) {
+    .lesson-item__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .lesson-item__actions .lesson-item__link {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* =========================================================
+   АДАПТИВНІСТЬ
+   ========================================================= */
+
+@media (max-width: 900px) {
+    .lesson-item {
+        grid-template-columns: 50px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .lesson-item__visual {
+        grid-column: 2;
+        min-height: 110px;
+        flex-direction: row;
+    }
+
+    .lesson-item__visual i {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+    .lessons-hero {
+        padding: 55px 0 60px;
+    }
+
+    .lessons-hero p {
+        font-size: 16px;
+    }
+
+    .lessons-list {
+        padding: 55px 0 65px;
+    }
+
+    .lesson-item {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 25px 20px;
+    }
+
+    .lesson-item__number {
+        font-size: 29px;
+    }
+
+    .lesson-item__content h3 {
+        font-size: 21px;
+    }
+
+    .lesson-item__description {
+        font-size: 15px;
+    }
+
+    .lesson-item__visual {
+        grid-column: 1;
+        min-height: 90px;
+    }
+
+    .lesson-item__link {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+}

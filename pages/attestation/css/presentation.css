@@ -1590,6 +1590,39 @@
 }
 
 /* =========================================================
+   КНОПКА ПОВЕРНЕННЯ НА ГОЛОВНУ СТОРІНКУ
+   ========================================================= */
+
+.thanks__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+    padding: 13px 26px;
+    border: 2px solid #e98b32;
+    border-radius: 30px;
+    background: #e98b32;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.thanks__button:hover {
+    background: transparent;
+    color: #e98b32;
+    transform: translateY(-3px);
+}
+
+.thanks__button i {
+    font-size: 14px;
+}
+
+/* =========================================================
    АДАПТИВНІСТЬ
    ========================================================= */
 @media (max-width: 850px) {
