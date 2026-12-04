@@ -95,7 +95,9 @@ function createResultCard(name) {
     button.dataset.folder = "9/origin";
 
     const image = document.createElement("img");
-    image.src = `images/9/origin/${name}.jpg`;
+    const extension = name === "d5v" ? "JPG" : "jpg";
+    image.src = `images/9/origin/${name}.${extension}`;
+    // image.src = `images/9/origin/${name}.jpg`;
     image.alt = "Грамота";
 
     button.append(image);
