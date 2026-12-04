@@ -502,6 +502,13 @@
 .title_orange {
   color: #e25007;
 }
+.title_orange a {
+  color: #e25007;
+  text-decoration: none;
+}
+.title_orange a:hover {
+  text-decoration: underline;
+}
 
 @media (max-width: 768px) {
   .title {

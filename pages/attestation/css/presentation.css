@@ -1,0 +1,1850 @@
+﻿/* =========================================================
+   ПРЕЗЕНТАЦІЯ — ОСНОВА
+   ========================================================= */
+
+.presentation {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.presentation__slide {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(25, 65, 85, 0.08);
+}
+
+/* =========================================================
+   ТИТУЛЬНИЙ СЛАЙД
+   ========================================================= */
+
+.presentation__slide--cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 570px;
+    padding: 20px 24px 28px;
+    background: #edf4f9;
+    background: #c9dff2;
+    color: #19394d;
+}
+
+/* Позначка */
+
+.presentation__eyebrow {
+    align-self: flex-start;
+    padding: 5px 10px;
+    border-radius: 7px;
+    background: #d9eaf8;
+    color: #2678b5;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Заголовки */
+
+.presentation__cover-content {
+    width: 100%;
+    margin: 24px 0 10px;
+    text-align: center;
+}
+
+.presentation__title {
+    margin: 0 0 10px;
+    color: #19394d;
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+    font-weight: 750;
+}
+
+.presentation__subtitle {
+    margin: 0;
+    color: #315a70;
+    font-size: clamp(17px, 2.2vw, 23px);
+    font-weight: 600;
+}
+
+/* ФОТОБАНЕР */
+
+.presentation__banner-wrap {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.presentation__banner {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+}
+
+/* Підпис під фото */
+
+.presentation__caption {
+    margin: 10px 0 20px;
+    color: #71818d;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Автор */
+
+.presentation__author {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 12px;
+}
+
+.presentation__author-name {
+    color: #19394d;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.presentation__author-position {
+    color: #647987;
+    font-size: 14px;
+    text-align: center;
+}
+
+.presentation__institution {
+    max-width: 650px;
+    margin: 0 0 20px;
+    color: #71818d;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* Кнопка */
+
+.presentation__start {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 10px;
+    background: #287f9a;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.presentation__start:hover {
+    background: #1d657d;
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   СЛАЙД 2 — ЗМІСТ
+   ========================================================= */
+
+.presentation__slide--contents {
+    min-height: 570px;
+    padding: 22px 30px 25px;
+    background: #edf4f9;
+    background: #c9dff2;
+    color: #19394d;
+}
+
+/* Верхній рядок */
+
+.presentation__slide-header {
+    /* width: calc(100% - 60px); */
+    max-width: 1020px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.presentation__slide-number {
+    color: #8197a5;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Заголовок */
+
+.presentation__contents-heading {
+    margin: 24px 0 25px;
+    text-align: center;
+}
+
+.presentation__contents-heading .presentation__title {
+    margin-bottom: 8px;
+}
+
+.presentation__contents-subtitle {
+    margin: 0;
+    color: #718694;
+    font-size: 15px;
+}
+
+/* Список */
+
+.presentation__contents-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.presentation__contents-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 62px;
+    padding: 12px 15px;
+    border: 1px solid #dce8ef;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.75);
+    color: #315268;
+    font-size: 14px;
+    line-height: 1.4;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.presentation__contents-item:hover {
+    transform: translateY(-2px);
+    background: #ffffff;
+}
+
+.presentation__contents-number {
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: #d9eaf8;
+    color: #2878a0;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Нижній підпис */
+
+.presentation__contents-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+    color: #8194a0;
+    font-size: 12px;
+}
+
+.presentation__contents-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #7da7bd;
+}
+
+/* =========================================================
+   СЛАЙД 3 — ПРО МЕНЕ
+   ========================================================= */
+
+.presentation__slide--about {
+    min-height: 570px;
+    padding: 22px 30px 25px;
+    background: #edf4f9;
+    background: #c9dff2;
+    color: #19394d;
+}
+
+/* Заголовок */
+
+.about__heading {
+    margin: 22px 0 25px;
+    text-align: center;
+}
+
+.about__heading .presentation__title {
+    margin-bottom: 7px;
+}
+
+.about__heading p {
+    margin: 0;
+    color: #718694;
+    font-size: 14px;
+}
+
+/* Основна частина */
+
+.about__main {
+    display: grid;
+    grid-template-columns: 0.9fr 1.3fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* Особистий блок */
+
+.about__identity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 18px;
+    border-radius: 14px;
+    background: #dcebf5;
+    text-align: center;
+}
+
+.about__monogram {
+    display: grid;
+    place-items: center;
+    width: 88px;
+    height: 88px;
+    margin-bottom: 15px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #2878a0;
+    font-size: 30px;
+    font-weight: 700;
+    box-shadow: 0 5px 18px rgba(40, 90, 120, 0.1);
+}
+
+.about__identity h3 {
+    margin: 0 0 7px;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.about__position {
+    margin: 0 0 14px;
+    color: #718694;
+    font-size: 14px;
+}
+
+.about__directions {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    width: 100%;
+}
+
+.about__directions span {
+    padding: 8px 12px;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, 0.75);
+    color: #315268;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.about__field {
+    margin-top: 13px;
+    color: #8194a0;
+    font-size: 12px;
+}
+
+/* Професійні відомості */
+
+.about__details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 13px;
+}
+
+.about__detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 15px;
+    border: 1px solid #dce8ef;
+    border-radius: 11px;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.about__detail-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 39px;
+    height: 39px;
+    border-radius: 9px;
+    background: #d9eaf8;
+    color: #2878a0;
+    font-size: 16px;
+}
+
+.about__detail-label {
+    display: block;
+    margin-bottom: 4px;
+    color: #8194a0;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.about__detail strong {
+    display: block;
+    color: #315268;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.about__detail p {
+    margin: 5px 0 0;
+    color: #718694;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Життєве кредо */
+
+.about__credo {
+    margin-top: 22px;
+    padding: 17px 20px;
+    border-left: 4px solid #70a9c5;
+    border-radius: 8px;
+    background: #dcebf5;
+    text-align: center;
+}
+
+.about__credo-label {
+    color: #6d8da1;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.about__credo p {
+    margin: 8px 0 0;
+    color: #315268;
+    font-size: 19px;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+.about__credo strong {
+    color: #2878a0;
+}
+
+.about__photo {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #ffffff;
+    box-shadow: 0 4px 18px rgba(25, 57, 77, 0.15);
+}
+
+.about__photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* =========================================================
+   СЛАЙД 4. МЕТОДИЧНА ПРОБЛЕМА
+   ========================================================= */
+
+.presentation__slide--method {
+    background: #edf4f9;
+    background: #c9dff2;
+    padding: 35px 40px;
+    min-height: 570px;
+}
+
+.method__heading {
+    width: 100%;
+    max-width: none;
+    text-align: center;
+    margin: 15px auto 0;
+}
+
+.method__heading p {
+    color: #557080;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+/* Кругова схема */
+
+.method__scheme {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    height: 365px;
+    margin: 25px auto 30px;
+}
+
+/* Зовнішнє коло */
+
+.method__orbit {
+    position: absolute;
+    width: 360px;
+    height: 330px;
+    border: 2px solid #c5dce3;
+    border-radius: 50%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Центральне коло */
+
+.method__center {
+    position: absolute;
+    z-index: 2;
+    width: 170px;
+    height: 170px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+    text-align: center;
+
+    background: #ffffff;
+    color: #19394d;
+    border: 5px solid #8ed6d0;
+    border-radius: 50%;
+    box-shadow: 0 5px 20px rgba(25, 57, 77, 0.13);
+}
+
+
+.method__center h3 {
+    font-size: 17px;
+    line-height: 1.35;
+}
+
+.method__text {
+    padding-bottom: 20px;
+}
+
+.method__item {
+    position: absolute;
+    z-index: 3;
+
+    width: 280px;
+    height: 55px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+
+    padding: 10px 14px;
+    text-align: left;
+
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(25, 57, 77, 0.09);
+}
+
+.method__item img {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.method__item img.nac {
+    width: 100px;
+    height: 100px;
+}
+
+.method__item h3 {
+    color: #19394d;
+    font-size: 13px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+/* П'ять напрямів по колу */
+
+.method__item--1 {
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.method__item--2 {
+    top: 85px;
+    right: 0;
+}
+
+.method__item--3 {
+    bottom: 0;
+    right: 75px;
+}
+
+.method__item--4 {
+    bottom: 0;
+    left: 75px;
+}
+
+.method__item--5 {
+    top: 85px;
+    left: 0;
+}
+
+/* Результат */
+
+.method__result {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 10px 20px;
+
+    text-align: center;
+    color: #244e51;
+    background: #f9b70e;
+    border-radius: 10px;
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+
+/* =========================================================
+   СЛАЙД 5. ОРГАНІЗАЦІЯ ОСВІТНЬОГО ПРОЦЕСУ
+   ========================================================= */
+
+.presentation__slide--organization {
+    padding: 35px 45px 45px;
+    background: #edf4f9;
+    background: #c9dff2;
+}
+
+.organization__title {
+    margin: 25px 0 35px;
+    color: #19394d;
+    font-size: 30px;
+    text-align: center;
+}
+
+.organization__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px 25px;
+    padding-top: 30px;
+}
+
+
+
+.organization__item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.organization__item h3 {
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    top: -35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 44px;
+    margin: 0;
+    padding: 8px 12px;
+
+    background: #579bd5;
+    border: 1px solid #397db7;
+
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+
+    box-shadow: 0 3px 7px rgba(25, 57, 77, 0.12);
+}
+
+/* Стрілочка зміщена лівіше */
+.organization__item h3::after {
+    content: "";
+    position: absolute;
+    left: 25%;
+    bottom: -14px;
+    transform: translateX(-50%);
+
+    width: 0;
+    height: 0;
+
+    border-left: 24px solid transparent;
+    border-right: 24px solid transparent;
+    border-top: 14px solid #579bd5;
+}
+
+.organization__item img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 5px 12px rgba(25, 57, 77, 0.18);
+}
+
+
+
+.organization__item img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(25, 57, 77, 0.12);
+}
+
+
+/* =========================================================
+   СЛАЙД 6. ІННОВАЦІЙНІ ПІДХОДИ
+   ========================================================= */
+
+.presentation__slide--innovation {
+    padding: 35px 0 40px;
+    background: #c9dff2;
+}
+
+.innovation__title {
+    margin: 20px 40px 30px;
+    color: #24547c;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.innovation__layout {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr 1fr;
+    align-items: center;
+    gap: 8px;
+}
+
+.innovation__column {
+    display: flex;
+    flex-direction: column;
+    gap: 38px;
+}
+
+.innovation__item {
+    position: relative;
+    min-height: 105px;
+    padding: 15px 60px 25px 20px;
+    color: #173e68;
+    text-align: center;
+    box-sizing: border-box;
+    /* Этот фильтр создает четкую синюю обводку 1px по контуру обрезанных фигур */
+    filter:
+        drop-shadow(1px 0 0 #24547c) drop-shadow(-1px 0 0 #24547c) drop-shadow(0 1px 0 #24547c) drop-shadow(0 -1px 0 #24547c);
+    z-index: 1;
+}
+
+/* 1. Основной жёлтый фон со срезанным правым нижним углом */
+.innovation__item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #ffbd00;
+    /* Срез правого нижнего угла: 60px по ширине, 45px по высоте */
+    clip-path: polygon(0 0,
+            100% 0,
+            100% calc(100% - 45px),
+            calc(100% - 60px) 100%,
+            0 100%);
+    z-index: -1;
+}
+
+/* 2. Загнутый уголок (изнанка тёмно-жёлтого цвета) */
+.innovation__item::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 60px;
+    /* Совпадает со срезом ::before */
+    height: 45px;
+    /* Совпадает со срезом ::before */
+    background: #c99000;
+    /* Тёмно-жёлтый цвет изнанки */
+    /* Четырёхугольник загнутого листа, как на скриншоте */
+    clip-path: polygon(100% 0,
+            /* Правая верхняя точка сгиба */
+            20% 20%,
+            /* Острый кончик, загнутый внутрь */
+            0 100%,
+            /* Левая нижняя точка сгиба */
+            35% 65%
+            /* Внутренний излом (необязательно, можно убрать для ровного треугольника) */
+        );
+    /* Более точная форма четырёхугольника со скриншота: */
+    clip-path: polygon(100% 0%,
+            /* Правый край сгиба */
+            18% 18%,
+            /* Верхний левый угол загнутого листа */
+            0% 100%
+            /* Нижний край сгиба */
+        );
+    z-index: 2;
+}
+
+.innovation__item h3 {
+    margin: 0 0 4px;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.innovation__item a {
+    color: #2c3e4e;
+    /* text-decoration: none; */
+}
+
+.innovation__item p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.25;
+}
+
+
+
+.innovation__images {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.innovation__images img {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 3px 8px rgba(25, 57, 77, 0.2);
+}
+
+
+/* =========================================================
+   СЛАЙД 7. АВТОРСЬКІ РОЗРОБКИ ТА ЦИФРОВІ МАТЕРІАЛИ
+   ========================================================= */
+
+.presentation__slide--materials {
+    padding: 35px 40px 40px;
+    background: #c9dff2;
+}
+
+.materials__title {
+    margin: 20px 0 30px;
+    color: #24547c;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.materials__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.materials__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(57, 125, 183, 0.35);
+    border-radius: 10px;
+    box-shadow: 0 5px 14px rgba(25, 57, 77, 0.12);
+}
+
+.materials__item h3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 54px;
+    margin: 0 0 15px;
+    color: #24547c;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.materials__item h3 a {
+    color: #24547c;
+}
+
+.materials__preview {
+    display: block;
+    width: 100%;
+    height: 175px;
+    object-fit: contain;
+    background: #fff;
+    border: 3px solid #fff;
+    border-radius: 6px;
+    box-shadow: 0 3px 9px rgba(25, 57, 77, 0.15);
+}
+
+.materials__item ul {
+    width: 100%;
+    flex-grow: 1;
+    margin: 18px 0;
+    padding-left: 20px;
+    color: #173e68;
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+.materials__item li {
+    margin-bottom: 8px;
+}
+
+.materials__qr {
+    display: block;
+    width: 100px;
+    height: 100px;
+    margin-top: auto;
+    padding: 5px;
+    background: #fff;
+    border: 1px solid #d5e2ed;
+    border-radius: 5px;
+    object-fit: contain;
+}
+
+/* =========================================================
+   СЛАЙД 8. ПРОФЕСІЙНЕ ЗРОСТАННЯ ПЕДАГОГА
+   ========================================================= */
+
+.presentation__slide--certificates {
+    padding: 35px 40px 40px;
+    background: #c9dff2;
+}
+
+.certificates__title {
+    margin: 20px 0 30px;
+    color: #24547c;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.certificates__gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+}
+
+.certificates__row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+}
+
+.certificates__card {
+    display: block;
+    padding: 5px;
+    background: #fff;
+    border: 1px solid #b5cde0;
+    border-radius: 5px;
+    box-shadow: 0 4px 12px rgba(25, 57, 77, 0.18);
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.certificates__card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(25, 57, 77, 0.25);
+}
+
+.certificates__row--horizontal .certificates__card {
+    width: 30%;
+    max-width: 330px;
+}
+
+.certificates__row--vertical .certificates__card {
+    width: 18%;
+    max-width: 190px;
+}
+
+.certificates__card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Попап */
+.certificate-modal {
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: rgba(10, 25, 40, 0.88);
+}
+
+.certificate-modal.is-open {
+    display: flex;
+}
+
+.certificate-modal__image {
+    display: block;
+    max-width: 90vw;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.4);
+}
+
+.certificate-modal__close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 42px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* =========================================================
+   СЛАЙД 9. РЕЗУЛЬТАТИВНІСТЬ РОБОТИ ГУРТКА
+   ========================================================= */
+
+.presentation__slide--results {
+    min-height: 100%;
+    height: auto;
+    padding: 35px 40px 50px;
+    background: #c9dff2;
+}
+
+.results__title {
+    margin: 20px 0 35px;
+    color: #24547c;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.results__group {
+    margin-bottom: 35px;
+}
+
+.results__group h3 {
+    margin: 0 0 22px;
+    color: #24547c;
+    font-size: 22px;
+    text-align: center;
+}
+
+.results__gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: center;
+    gap: 22px;
+}
+
+.results__card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    height: 190px;
+    padding: 6px;
+    background: #fff;
+    border: 1px solid #b5cde0;
+    border-radius: 5px;
+    box-shadow: 0 4px 12px rgba(25, 57, 77, 0.16);
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.results__card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(25, 57, 77, 0.25);
+}
+
+.results__card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.results__gallery--vertical {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.results__gallery--vertical .results__card {
+    width: 190px;
+    height: 250px;
+}
+
+.results__gallery:not(.results__gallery--vertical) {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.results__gallery:not(.results__gallery--vertical) .results__card {
+    width: 30%;
+    max-width: 330px;
+}
+
+
+/* =========================================================
+   СЛАЙД 10. ГРАН-ПРІ GENIUS Olympiad Ukraine 2026
+   ========================================================= */
+
+.presentation__slide--grand-prix {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px 45px;
+    background: #fff;
+    color: #29465f;
+}
+
+.grand-prix__title {
+    margin: 25px 0 20px;
+    color: #24547c;
+    font-size: 30px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.grand-prix__intro,
+.grand-prix__conclusion {
+    max-width: 950px;
+    margin: 0 auto 25px;
+    font-size: 17px;
+    line-height: 1.65;
+    text-align: justify;
+}
+
+.grand-prix__main-photo {
+    width: 100%;
+    max-width: 760px;
+    margin: 25px auto 35px;
+    text-align: center;
+}
+
+.grand-prix__main-photo img {
+    display: block;
+    width: 100%;
+    max-height: 430px;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(25, 57, 77, 0.16);
+}
+
+.grand-prix__main-photo p {
+    margin: 12px 0 0;
+    color: #58758d;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.grand-prix__section {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.grand-prix__section h3 {
+    margin: 0 0 20px;
+    color: #24547c;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.grand-prix__diplomas,
+.grand-prix__certificates {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.grand-prix__diplomas img {
+    display: block;
+    width: calc(50% - 15px);
+    max-width: 440px;
+    max-height: 360px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(25, 57, 77, 0.14);
+}
+
+.grand-prix__certificates>div {
+    width: calc(50% - 15px);
+    max-width: 380px;
+}
+
+.grand-prix__certificates img {
+    display: block;
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(25, 57, 77, 0.14);
+}
+
+.grand-prix__certificates p {
+    margin: 12px 0 0;
+    color: #58758d;
+    font-size: 15px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.grand-prix__conclusion {
+    margin-top: 35px;
+    padding: 20px 25px;
+    background: #f0f6fb;
+    border-left: 4px solid #579bd5;
+    border-radius: 6px;
+}
+
+
+.grand-prix__zoom {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+.grand-prix__zoom img {
+    transition: transform 0.25s ease;
+}
+
+.grand-prix__zoom:hover img {
+    transform: scale(1.025);
+}
+
+/* Кнопки увеличения дипломов и сертификатов */
+.grand-prix__diplomas .grand-prix__zoom {
+    width: calc(50% - 15px);
+    max-width: 440px;
+}
+
+.grand-prix__certificates .grand-prix__zoom {
+    width: 100%;
+    max-width: none;
+}
+
+/* Убираем подсветку и рамку кнопки */
+.grand-prix__zoom {
+    background: transparent;
+    border: none;
+    outline-offset: 4px;
+    box-shadow: none;
+}
+
+/* Изображение не должно растягиваться при наведении */
+.grand-prix__zoom:hover img {
+    transform: none;
+}
+
+/* Дипломы — выравнивание и увеличение */
+.grand-prix__diplomas {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.grand-prix__diplomas .grand-prix__zoom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1 1 0;
+    width: auto;
+    max-width: 440px;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.grand-prix__diplomas .grand-prix__zoom img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 360px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(25, 57, 77, 0.14);
+    transform: none;
+}
+
+/* Убираем синюю подсветку */
+.grand-prix__zoom:hover,
+.grand-prix__zoom:focus,
+.grand-prix__zoom:focus-visible,
+.grand-prix__zoom:active {
+    background: transparent;
+    box-shadow: none;
+    outline: none;
+}
+
+@media (max-width: 700px) {
+    .grand-prix__diplomas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .grand-prix__diplomas .grand-prix__zoom {
+        flex: none;
+        width: 100%;
+    }
+}
+
+/* Відзнаки керівника гуртка */
+.results__gallery--leader {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.results__gallery--leader .results__card {
+    width: 30%;
+    max-width: 330px;
+    height: 190px;
+}
+
+.results__gallery--leader .results__card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.results__gallery--leader .results__card--vertical {
+    width: 190px;
+    height: 250px;
+}
+
+
+/* =========================================================
+   СЛАЙД 11 — ПОДЯКА
+   ========================================================= */
+
+.presentation__slide--thanks {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #fffaf3;
+    background: #c9dff2;
+}
+
+.thanks__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.thanks__decoration {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+
+    span {
+        display: block;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #f3a044;
+    }
+
+    span:nth-child(2) {
+        width: 15px;
+        height: 15px;
+        background: #e77b35;
+    }
+}
+
+.thanks__title {
+    margin: 0 0 24px;
+    color: #d96e2d;
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.thanks__subtitle {
+    max-width: 600px;
+    margin: 0 0 35px;
+    color: #555;
+    font-size: clamp(17px, 2vw, 22px);
+    line-height: 1.6;
+}
+
+.thanks__text {
+    max-width: 650px;
+    padding: 24px 30px;
+    border-left: 3px solid #efa04c;
+    background: rgba(255, 255, 255, 0.75);
+    background: rgba(201, 223, 242, 0.25);
+    border-radius: 0 12px 12px 0;
+
+    p {
+        margin: 0;
+        color: #555;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+}
+
+.thanks__slogan {
+    margin: 40px 0 0;
+    color: #b96832;
+    font-size: clamp(20px, 2.5vw, 27px);
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.presentation__slide--thanks .presentation__slide-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    padding-top: 20px;
+}
+
+/* =========================================================
+   РЕЖИМ ПЕРЕГЛЯДУ СЛАЙДІВ
+   ========================================================= */
+
+/* =========================================================
+   ПЕРЕМИКАННЯ СЛАЙДІВ
+   ========================================================= */
+
+/* Усі слайди приховані */
+.presentation__slide {
+    display: none;
+}
+
+/* Слайд 1 */
+.presentation__slide--cover.is-active {
+    display: flex;
+}
+
+/* Слайди 2–10 */
+.presentation__slide--contents.is-active,
+.presentation__slide--about.is-active,
+.presentation__slide--method.is-active,
+.presentation__slide--organization.is-active,
+.presentation__slide--innovation.is-active,
+.presentation__slide--materials.is-active,
+.presentation__slide--certificates.is-active,
+.presentation__slide--results.is-active,
+.presentation__slide--grand-prix.is-active {
+    display: block;
+}
+
+/* Слайд 11 */
+.presentation__slide--thanks.is-active {
+    display: flex;
+}
+
+/* Шкала прогресу */
+.presentation__progress {
+    width: 100%;
+    max-width: 1100px;
+    height: 5px;
+    margin: 15px auto 0;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #dce8ef;
+}
+
+.presentation__progress-bar {
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: #e98b32;
+    transition: width 0.3s ease;
+}
+
+/* Кнопка керування звуком */
+.presentation__sound {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    z-index: 110;
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+    background: #e98b32;
+    color: #fff;
+
+    font-size: 19px;
+    cursor: pointer;
+
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.presentation__sound:hover {
+    background: #d8751f;
+    transform: scale(1.08);
+}
+
+
+
+/* =========================================================
+   НАВІГАЦІЯ МІЖ СЛАЙДАМИ
+   ========================================================= */
+
+.presentation__navigation {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: min(100% - 40px, 1250px);
+    display: flex;
+    justify-content: space-between;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+    pointer-events: none;
+}
+
+.presentation__arrow {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: #e98b32;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.presentation__arrow:hover {
+    background: #d8751f;
+    transform: scale(1.08);
+}
+
+.presentation__arrow:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+/* =========================================================
+   АДАПТИВНІСТЬ
+   ========================================================= */
+@media (max-width: 850px) {
+    .materials__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .materials__item {
+        padding: 20px;
+    }
+
+    .materials__preview {
+        height: 220px;
+    }
+
+    .results__gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .results__gallery--vertical {
+        display: flex;
+    }
+}
+
+@media (max-width: 768px) {
+    .organization__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 18px;
+    }
+
+    .organization__item img {
+        height: 160px;
+    }
+
+    .organization__title {
+        font-size: 25px;
+    }
+
+    .innovation__layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .innovation__images {
+        grid-row: 1;
+    }
+
+    .innovation__column {
+        gap: 20px;
+    }
+
+    .innovation__column .innovation__item::after {
+        display: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .presentation__slide--method {
+        padding: 20px 15px;
+    }
+
+    .method__scheme {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 20px 0;
+    }
+
+    .method__orbit {
+        display: none;
+    }
+
+    .method__center {
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: none;
+        flex-shrink: 0;
+    }
+
+    .method__item,
+    .method__item--1,
+    .method__item--2,
+    .method__item--3,
+    .method__item--4,
+    .method__item--5 {
+        position: relative;
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .presentation__slide--grand-prix {
+        padding: 25px 18px;
+    }
+
+    .grand-prix__title {
+        font-size: 24px;
+    }
+
+    .grand-prix__intro,
+    .grand-prix__conclusion {
+        font-size: 15px;
+    }
+
+    .grand-prix__diplomas,
+    .grand-prix__certificates {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .grand-prix__diplomas img,
+    .grand-prix__certificates>div {
+        width: 100%;
+        max-width: 440px;
+    }
+
+    .results__gallery--leader .results__card {
+        width: 100%;
+        max-width: 330px;
+    }
+}
+
+@media (max-width: 600px) {
+    .presentation__slide--cover {
+        min-height: auto;
+        padding: 16px 14px 24px;
+    }
+
+    .presentation__cover-content {
+        margin-top: 25px;
+    }
+
+    .presentation__title {
+        font-size: 29px;
+    }
+
+    .presentation__subtitle {
+        font-size: 17px;
+    }
+
+    .presentation__banner {
+        height: 145px;
+        border-radius: 11px;
+    }
+
+    .presentation__author-name {
+        font-size: 18px;
+    }
+
+    .presentation__slide--contents {
+        min-height: auto;
+        padding: 16px 14px 22px;
+    }
+
+    .presentation__contents-heading {
+        margin: 22px 0;
+    }
+
+    .presentation__contents-list {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .presentation__contents-item {
+        min-height: 55px;
+        font-size: 13px;
+    }
+
+    .presentation__slide--about {
+        min-height: auto;
+        padding: 16px 14px 22px;
+    }
+
+    .about__heading {
+        margin: 20px 0;
+    }
+
+    .about__main {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .about__identity {
+        padding: 20px 15px;
+    }
+
+    .about__monogram {
+        width: 72px;
+        height: 72px;
+        font-size: 25px;
+    }
+
+    .about__identity h3 {
+        font-size: 19px;
+    }
+
+    .about__directions {
+        flex-direction: row;
+    }
+
+    .about__directions span {
+        flex: 1;
+        font-size: 12px;
+    }
+
+    .about__details {
+        gap: 9px;
+    }
+
+    .about__detail {
+        padding: 12px;
+    }
+
+    .about__credo {
+        margin-top: 15px;
+        padding: 14px 12px;
+    }
+
+    .about__credo p {
+        font-size: 16px;
+    }
+
+    .presentation__slide--method {
+        padding: 25px 18px;
+    }
+
+    .organization__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .organization__item img {
+        height: auto;
+        max-height: 240px;
+    }
+}
+
+@media (max-width: 500px) {
+    .presentation__slide--results {
+        padding: 25px 15px;
+    }
+
+    .results__gallery {
+        gap: 12px;
+    }
+
+    .results__card {
+        height: 140px;
+    }
+}
