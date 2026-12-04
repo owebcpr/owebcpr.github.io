@@ -12,7 +12,8 @@ const certificateModalClose = document.querySelector(".certificate-modal__close"
 
 // Відкриття грамоти
 function openCertificate(name, folder) {
-    certificateModalImage.src = `images/${folder}/${name}.jpg`;
+    const extension = name === "d5v" ? "JPG" : "jpg";
+    certificateModalImage.src = `images/${folder}/${name}.${extension}`;
     certificateModal.classList.add("is-open");
     document.body.style.overflow = "hidden";
 }
